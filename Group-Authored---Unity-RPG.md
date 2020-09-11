@@ -1,8 +1,12 @@
 ![](https://media.discordapp.net/attachments/750433727888228392/754059258089177268/unknown.png)
 __**Roadmap Key:**__
+
 **Yellow:** To Do
+
 **Green:** Need to Do
+
 **Light Green:** Optional
+
 **Light Blue:** Done
 
 __**James Zhao:**__
