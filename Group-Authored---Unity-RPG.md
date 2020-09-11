@@ -1,4 +1,7 @@
-![](https://media.discordapp.net/attachments/750433727888228392/754059258089177268/unknown.png)
+### Road Map
+
+![](https://cdn.discordapp.com/attachments/750433727888228392/754063001157632021/unknown.png)
+
 ### Roadmap Key:
 
 **Yellow:** To Do  
