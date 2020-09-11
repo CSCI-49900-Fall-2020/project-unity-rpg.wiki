@@ -1,4 +1,4 @@
-### Road Map
+## Road Map
 
 ![](https://cdn.discordapp.com/attachments/750433727888228392/754063554713485422/unknown.png)
 
@@ -10,6 +10,9 @@
 **Light Blue:** Done
 
 ---
+
+## Individual Work
+This is work that will be done separately.
 
 ### James Zhao:
 - [x] Creating the dialogue box to be used by every other member. ex. cutscenes, tootips, npc dialogue, etc
@@ -24,3 +27,19 @@
 - [ ] Character Swapping
 - [ ] Fix/Modify Enemy.cs
 
+---
+
+## Group Work
+This is work that will be done as a team.
+
+### Inventory
+**Names:** Hubert & Paolo
+
+### Maps
+**Names:** Paolo & James
+
+### Skill Tree
+**Names:** James, Hubert & Phillip
+
+### Save System
+**Names:** James, Hubert, Phillip & Paolo
