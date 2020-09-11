@@ -1,13 +1,12 @@
 ![](https://media.discordapp.net/attachments/750433727888228392/754059258089177268/unknown.png)
 ### Roadmap Key:
 
-__Yellow:__ To Do
+**Yellow:** To Do  
+**Green:** Need to Do  
+**Light Green:** Optional  
+**Light Blue:** Done
 
-__Green:__ Need to Do
-
-__Light Green:__ Optional
-
-__Light Blue:__ Done
+---
 
 ### James Zhao:
 - [x] Creating the dialogue box to be used by every other member. ex. cutscenes, tootips, npc dialogue, etc
