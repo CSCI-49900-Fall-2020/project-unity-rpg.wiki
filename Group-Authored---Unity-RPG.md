@@ -1,16 +1,3 @@
-# Road Map
-
-![](https://cdn.discordapp.com/attachments/750433727888228392/754063554713485422/unknown.png)
-
-## Roadmap Key:
-
-**Yellow:** To Do  
-**Green:** Need to Do  
-**Light Green:** Optional  
-**Light Blue:** Done
-
----
-
 # Individual Work
 This is work that will be done separately.
 
