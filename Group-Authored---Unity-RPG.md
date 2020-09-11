@@ -33,13 +33,17 @@ This is work that will be done separately.
 This is work that will be done as a team.
 
 ## Inventory
-**Who:** Hubert & Paolo
+**Who:** Hubert & Paolo  
+**Description:** Database of what items the player and their characters currently possesses
 
 ## Maps
-**Who:** Paolo & James
+**Who:** Paolo & James  
+**Description:** The area of the screen that the player characters move around 
 
 ## Skill Tree
-**Who:** James, Hubert & Phillip
+**Who:** James, Hubert & Phillip  
+**Description:** The special abilities that characters can use, which consume MP, that shoot projectiles and the players can select from.
 
 ## Save System
-**Who:** James, Hubert, Phillip & Paolo
+**Who:** James, Hubert, Phillip & Paolo  
+**Description:** For players to retain progress in the game so that they do not have to restart from the very beginning.
