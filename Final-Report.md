@@ -1,3 +1,6 @@
+### Deployment
+Link: [Here](https://play.unity.com/mg/2d/project-unity-rpg-by-hubert-ye-james-zhao-paolo-tejeda-and-phillip-chen)
+
 # CSCI 499 Capstone Final Report
 
 Hubert Ye, James Zhao, Paolo Tejeda, Phillip Chen
